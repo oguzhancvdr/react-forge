@@ -1,0 +1,74 @@
+:root {
+  /*
+   * Semantic colors
+   * These values must stay synchronized with DESIGN.md.
+   */
+
+  --background: rgb(248 250 252);
+  --foreground: rgb(15 23 42);
+
+  --card: rgb(255 255 255);
+  --card-foreground: rgb(15 23 42);
+
+  --primary: rgb(37 99 235);
+  --primary-foreground: rgb(255 255 255);
+
+  --secondary: rgb(241 245 249);
+  --secondary-foreground: rgb(30 41 59);
+
+  --muted: rgb(241 245 249);
+  --muted-foreground: rgb(71 85 105);
+
+  --faint: rgb(248 250 252);
+  --faint-foreground: rgb(100 116 139);
+
+  --accent: rgb(226 232 240);
+
+  --danger: rgb(220 38 38);
+  --danger-foreground: rgb(255 255 255);
+
+  --success: rgb(22 101 52);
+  --success-foreground: rgb(255 255 255);
+
+  --warning: rgb(161 98 7);
+  --warning-foreground: rgb(255 255 255);
+
+  --border: rgb(203 213 225);
+  --input: rgb(203 213 225);
+  --ring: rgb(37 99 235);
+}
+
+[data-theme='dark'] {
+  --background: rgb(15 23 42);
+  --foreground: rgb(241 245 249);
+
+  --card: rgb(30 41 59);
+  --card-foreground: rgb(241 245 249);
+
+  --primary: rgb(96 165 250);
+  --primary-foreground: rgb(15 23 42);
+
+  --secondary: rgb(51 65 85);
+  --secondary-foreground: rgb(241 245 249);
+
+  --muted: rgb(51 65 85);
+  --muted-foreground: rgb(203 213 225);
+
+  --faint: rgb(30 41 59);
+  --faint-foreground: rgb(148 163 184);
+
+  --accent: rgb(71 85 105);
+
+  --danger: rgb(248 113 113);
+  --danger-foreground: rgb(15 23 42);
+
+  --success: rgb(74 222 128);
+  --success-foreground: rgb(15 23 42);
+
+  --warning: rgb(250 204 21);
+  --warning-foreground: rgb(15 23 42);
+
+  --border: rgb(71 85 105);
+  --input: rgb(71 85 105);
+  --ring: rgb(96 165 250);
+}
