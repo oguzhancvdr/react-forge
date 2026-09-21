@@ -1,3 +1,15 @@
+## Local mock authentication
+
+The application uses the backend authentication endpoints described below by default. For local UI development without a backend, enable the built-in mock auth provider in `.env.local`:
+
+```dotenv
+VITE_AUTH_MODE=mock
+VITE_DEV_AUTH_USERNAME=username
+VITE_DEV_AUTH_PASSWORD=password
+```
+
+Mock auth stores the signed-in developer user in browser local storage, so protected routes and page refreshes work locally. Do not enable mock auth in a production build.
+
 # Authentication contract
 
 This template assumes that the backend owns the authenticated session through a cookie. The frontend does not persist credentials.

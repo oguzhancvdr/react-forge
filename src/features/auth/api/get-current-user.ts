@@ -5,6 +5,7 @@ import {
   authenticatedUserSchema,
   type AuthenticatedUser,
 } from '../schemas/authenticated-user-schema';
+import { getMockCurrentUser, isMockAuthEnabled } from './mock-auth';
 
 type GetCurrentUserOptions = {
   signal?: AbortSignal;
@@ -13,6 +14,10 @@ type GetCurrentUserOptions = {
 export async function getCurrentUser({
   signal,
 }: GetCurrentUserOptions = {}): Promise<AuthenticatedUser | null> {
+  if (isMockAuthEnabled()) {
+    return getMockCurrentUser();
+  }
+
   try {
     return await apiClient.get<AuthenticatedUser>('/auth/me', {
       schema: authenticatedUserSchema,
