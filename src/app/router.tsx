@@ -15,6 +15,7 @@ const router = createBrowserRouter([
     path: '/',
     Component: RootLayout,
     ErrorBoundary: RootErrorBoundary,
+    HydrateFallback: () => <div>Loading initial data...</div>,
 
     children: [
       {
@@ -63,7 +64,6 @@ const router = createBrowserRouter([
         middleware: [requireAuthenticatedUser],
         loader: protectedLayoutLoader,
         Component: ProtectedLayout,
-
         handle: {
           title: 'Application',
           requiresAuth: true,
