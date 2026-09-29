@@ -13,7 +13,7 @@ export const requireAuthenticatedUser: MiddlewareFunction = async function requi
   { context, request },
   next,
 ) {
-  const user = await queryClient.fetchQuery(currentUserQueryOptions);
+  const user = await queryClient.query(currentUserQueryOptions);
 
   if (!user) {
     const requestedUrl = new URL(request.url);
@@ -29,7 +29,7 @@ export const requireAuthenticatedUser: MiddlewareFunction = async function requi
 
 export const redirectAuthenticatedUser: MiddlewareFunction =
   async function redirectAuthenticatedUser({ request }, next) {
-    const user = await queryClient.fetchQuery(currentUserQueryOptions);
+    const user = await queryClient.query(currentUserQueryOptions);
 
     if (!user) {
       return next();
